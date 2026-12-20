@@ -127,6 +127,8 @@ python3 -m errorprobe.report \
 |---|---|---:|---:|---:|---:|---:|
 | ErrorProbe (Table 1, memory off) | `Qwen3.5-9B` | 39.68 | 21.84 | 23.26 | 20.29 | 55.03 |
 | ErrorProbe + VEM *(done locally)* | `Qwen3.5-9B` | 42.33 | 21.84 | 22.48 | 18.12 | — |
+| ErrorProbe (Table 1, memory off) | `DeepSeek-8B` | 24.34 | 10.34 | 17.05 | 8.70 | 35.97 |
+| ErrorProbe + VEM *(done locally)* | `DeepSeek-8B` | 19.58 | 25.29 | 21.71 | 8.70 | — |
 | ErrorProbe (Table 1, memory off) | `GPT-4o` | 38.62 | 21.84 | 27.13 | 28.26 | 59.52 |
 | **ErrorProbe + VEM (Priority 2 / 3)** | **`GPT-4o`** | **[TBD]** | **[TBD]** | **[TBD]** | **[TBD]** | **[TBD]** |
 | ErrorProbe (Table 13, memory off) | `GPT-5` | 49.21 | 16.09 | 26.36 | 20.29 | — |
